@@ -2,9 +2,9 @@
 
 > *"Build cool stuff. Break limits. Repeat."*
 
-Welcome to the official GitHub repository of **Developer.rs** — the online identity of **Rishabh Sharma**, a 17-year-old passionate **full-stack developer** from **Sikar, Rajasthan (India)**.
+Welcome to the official GitHub repository of **Developer.rs** - the online identity of **Rishabh Sharma**, a 17-year-old passionate **full-stack developer** from **Sikar, Rajasthan (India)**.
 
-I'm the creator behind **Zenuxs**, building **AI Assistants**, **Discord Bots**, **Web Systems**, and **Minecraft Plugins** — all focused on creativity, automation, and innovation.
+I'm the creator behind **Zenuxs**, building **AI Assistants**, **Discord Bots**, **Web Systems**, and **Minecraft Plugins** - all focused on creativity, automation, and innovation.
 
 ---
 
@@ -19,7 +19,7 @@ I'm the creator behind **Zenuxs**, building **AI Assistants**, **Discord Bots**,
 ## About Me
 
 Hey! I'm **Rishabh Sharma**, also known online as **Developer.rs**.
-I love creating digital systems that connect ideas with technology — from **Discord automation** to **AI-powered tools**, and from **modern web apps** to **Minecraft integrations**.
+I love creating digital systems that connect ideas with technology - from **Discord automation** to **AI-powered tools**, and from **modern web apps** to **Minecraft integrations**.
 
 ### Quick Facts
 
@@ -66,18 +66,10 @@ I love creating digital systems that connect ideas with technology — from **Di
 
 ---
 
-## GitHub Trophy Wall
-
-<p align="center">
-  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=developer-rs5&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-</p>
-
----
-
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=developer-rs5&show_icons=true&theme=radical" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=developer-rs5&show_icons=true&theme=radical&rank_icon=percentile" width="48%" alt="GitHub Stats with Global Percentile" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-rs5&layout=compact&theme=radical" width="48%" alt="Top Languages" />
 </p>
 
@@ -86,12 +78,14 @@ I love creating digital systems that connect ideas with technology — from **Di
 ## Contribution Graph
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=developer-rs5&theme=radical" alt="Profile Details" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=developer-rs5&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution Graph" />
 </p>
+
+---
 
 ## Contact & Links
 
-- Portfolio: [rishabh.zenuxshost.fun](https://rs.zenuxs.in)
+- Portfolio: [rishabh.zenuxshost.fun](https://rishabh.zenuxshost.fun)
 - Email: [rs@zenuxs.in](mailto:rs@zenuxs.in)
 - Discord Server: [Zenuxs Support](https://discord.zenuxs.in)
 - YouTube: [Developer RS](https://www.youtube.com/@developer-rs)
@@ -106,4 +100,4 @@ I love creating digital systems that connect ideas with technology — from **Di
 > **Developer.rs** is the digital moniker of **Rishabh Sharma**, a 17-year-old full-stack developer from India, focused on bots, automation, and next-gen web development.
 > All official projects and plugins under the **Zenuxs** brand are authored or maintained by him.
 
-*When you see "developer.rs", it's me — Rishabh Sharma.*
+*When you see "developer.rs", it's me - Rishabh Sharma.*
