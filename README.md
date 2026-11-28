@@ -75,10 +75,10 @@ I love creating digital systems that connect ideas with technology - from **Disc
 
 ---
 
-## Contribution Graph
+## Contribution Graph (2026)
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=developer-rs5&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=developer-rs5&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph%20(2026)&from=2026-01-01&to=2026-12-31" alt="Contribution Graph for 2026" />
 </p>
 
 ---
