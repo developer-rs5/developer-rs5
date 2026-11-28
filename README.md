@@ -86,9 +86,8 @@ I love creating digital systems that connect ideas with technology — from **Di
 ## Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=developer-rs5&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=developer-rs5&theme=radical" alt="Profile Details" />
 </p>
----
 
 ## Contact & Links
 
