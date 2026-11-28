@@ -69,7 +69,7 @@ I love creating digital systems that connect ideas with technology - from **Disc
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=developer-rs5&show_icons=true&theme=radical&rank_icon=percentile" width="48%" alt="GitHub Stats with Global Percentile" />
+  <img src="https://github-readme-stats.vercel.app/api?username=developer-rs5&show_icons=true&theme=radical&rank_icon=percentile&commits_year=2026" width="48%" alt="GitHub Stats with Global Percentile and 2026 Commits" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-rs5&layout=compact&theme=radical" width="48%" alt="Top Languages" />
 </p>
 
